@@ -15,7 +15,8 @@ git folder: /usr/local/src
 log file/errors: ~/.local/rpi...
 
 * logger
-sys.stderr in a file for client ("player")
+
+traceback in a file for client and for api with 2>>
 
 info in some log file
 
